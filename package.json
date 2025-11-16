@@ -1,0 +1,29 @@
+{
+  "name": "blockchain-todo-dapp",
+  "version": "1.0.0",
+  "description": "Blockchain-based Todo List Decentralized Application",
+  "private": true,
+  "scripts": {
+    "install:all": "cd contracts && npm install && cd ../backend && npm install && cd ../frontend && npm install",
+    "compile": "cd contracts && npm run compile",
+    "test": "cd contracts && npm test",
+    "deploy:local": "cd contracts && npm run deploy:local",
+    "start:node": "cd contracts && npx hardhat node",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "todo",
+    "dapp",
+    "decentralized",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0"
+  }
+}

@@ -1,0 +1,79 @@
+═══════════════════════════════════════════════════════════════════
+  BLOCKCHAIN TODO DAPP - QUICK START GUIDE
+═══════════════════════════════════════════════════════════════════
+
+📋 PREREQUISITES:
+─────────────────────────────────────────────────────────────────
+1. Node.js v18+ (Download from https://nodejs.org/)
+2. MetaMask browser extension (Install from browser store)
+
+🚀 INSTALLATION & SETUP:
+─────────────────────────────────────────────────────────────────
+
+Step 1: Install Node.js
+   - Go to https://nodejs.org/
+   - Download and install version 18 or higher
+   - Verify: node --version
+
+Step 2: Install MetaMask
+   - Chrome: https://chrome.google.com/webstore/detail/metamask
+   - Firefox: https://addons.mozilla.org/firefox/addon/ether-metamask/
+   - Create/import wallet and save seed phrase
+
+Step 3: Make Scripts Executable (Mac/Linux only)
+   chmod +x start.sh stop.sh
+
+Step 4: Start the Project
+   ./start.sh
+
+   Wait for: "✅ All services are running!"
+
+🔧 METAMASK SETUP:
+─────────────────────────────────────────────────────────────────
+
+Step 1: Get Your Address
+   - Open MetaMask
+   - Click account icon → Copy address (starts with 0x)
+
+Step 2: Add Network
+   - MetaMask → Network dropdown → Add Network
+   - Network Name: Localhost 8545
+   - RPC URL: http://127.0.0.1:8545
+   - Chain ID: 1337
+   - Currency: ETH
+   - Save and select it
+
+Step 3: Fund Your Account
+   node fund-account.js YOUR_METAMASK_ADDRESS
+
+   Example:
+   node fund-account.js 0x1234567890123456789012345678901234567890
+
+🌐 USE THE DAPP:
+─────────────────────────────────────────────────────────────────
+
+1. Open browser: http://localhost:3000
+2. Click "Connect MetaMask Wallet"
+3. Approve connection
+4. Start creating tasks!
+
+🛑 STOP THE PROJECT:
+─────────────────────────────────────────────────────────────────
+
+   ./stop.sh
+
+❌ COMMON ISSUES:
+─────────────────────────────────────────────────────────────────
+
+Port in use? → Run: ./stop.sh then ./start.sh
+Can't connect? → Use RPC: http://127.0.0.1:8545 (not localhost)
+No funds? → Run: node fund-account.js YOUR_ADDRESS
+Scripts won't run? → Use: bash start.sh (Windows) or chmod +x *.sh
+
+📚 FOR DETAILED INSTRUCTIONS:
+─────────────────────────────────────────────────────────────────
+
+See: INSTALLATION_GUIDE.md
+
+═══════════════════════════════════════════════════════════════════
+
